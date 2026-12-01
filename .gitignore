@@ -1,0 +1,34 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Local databases and AI memory
+memory/
+rag/
+*.db
+*.sqlite
+*.sqlite3
+chroma_test/
+
+# Private documents and generated reports
+documents/
+test_documents/
+reports/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+﻿streamlit
+chromadb
+ollama
+pandas
+matplotlib
+python-docx
+pypdf
+reportlab
